@@ -1,0 +1,25 @@
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/README.md b/README.md[m
+[1mindex 4f820a7..0c0f805 100644[m
+[1m--- a/README.md[m
+[1m+++ b/README.md[m
+[36m@@ -249,7 +249,7 @@[m [mThe system provides comprehensive backtesting for:[m
+ [m
+ ## Contributing[m
+ [m
+[31m-This project is part of Rivier University COMP-699 Professional Seminar student projects. Contributions are welcome from the academic community.[m
+[32m+[m[32mThis project is part of University of North Texas Professional Seminar student projects. Contributions are welcome from the academic community.[m
+ [m
+ ### Development Setup[m
+ [m
+[36m@@ -291,8 +291,8 @@[m [mThis project is licensed under the MIT License - see the [LICENSE](LICENSE) file[m
+ [m
+ ## Acknowledgments[m
+ [m
+[31m-- Rivier University Computer Science Department[m
+[31m-- COMP-699 Professional Seminar participants[m
+[32m+[m[32m- University of North Texas Data science Science Department[m
+[32m+[m[32m- Professional Seminar participants[m
+ - Open source community contributors[m
+ [m
+ ## Support[m

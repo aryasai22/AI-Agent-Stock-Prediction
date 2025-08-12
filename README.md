@@ -67,19 +67,19 @@ The easiest way to get started is using GitHub Codespaces, which provides a pre-
 1. **Update and install essential packages**
    ```bash
    sudo apt update && sudo apt install -y \
-       software-properties-common \
-       curl \
-       zip \
-       unzip \
-       tar \
-       ca-certificates \
-       git \
-       wget \
-       build-essential \
-       vim \
-       jq \
-       firefox \
-       wslu \
+    software-properties-common \
+    curl \
+    zip \
+    unzip \
+    tar \
+    ca-certificates \
+    git \
+    wget \
+    build-essential \
+    vim \
+    jq \
+    firefox \  
+    wslu \
        && sudo apt clean
    ```
 
@@ -249,7 +249,7 @@ The system provides comprehensive backtesting for:
 
 ## Contributing
 
-This project is part of Rivier University COMP-699 Professional Seminar student projects. Contributions are welcome from the academic community.
+This project is part of University of North Texas Professional Seminar student projects. Contributions are welcome from the academic community.
 
 ### Development Setup
 
@@ -291,8 +291,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Acknowledgments
 
-- Rivier University Computer Science Department
-- COMP-699 Professional Seminar participants
+- University of North Texas Data Science Department
+- Professional Seminar participants
 - Open source community contributors
 
 ## Support
